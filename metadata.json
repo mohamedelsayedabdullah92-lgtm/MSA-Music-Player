@@ -1,0 +1,6 @@
+{
+  "name": "MSA PLAYER",
+  "description": "مشغل موسيقى محلي بواجهة عربية داكنة مستوحاة من كاسيت السيارة مع إكوالايزر احترافي وصوت محيطي",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

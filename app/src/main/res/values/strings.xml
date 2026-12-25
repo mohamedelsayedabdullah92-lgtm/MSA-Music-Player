@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">MSA PLAYER</string>
+    <string name="tab_player">المشغل</string>
+    <string name="tab_library">المكتبة</string>
+    <string name="tab_equalizer">المعادل</string>
+    <string name="unknown_label">غير معروف</string>
+    <string name="pick_folder">اختيار فولدر</string>
+    <string name="pick_files">اختيار ملفات</string>
+    <string name="search_hint">ابحث عن أغنية أو مغني أو ألبوم…</string>
+    <string name="filter_all_songs">كل الأغاني</string>
+    <string name="filter_folders">الفولدرات</string>
+    <string name="filter_artists">المغنيين</string>
+    <string name="filter_albums">الألبومات</string>
+    <string name="eq_title">الإكوالايزر</string>
+    <string name="surround_title">الصوت المحيطي</string>
+    <string name="loudness_label">LOUDNESS</string>
+    <string name="no_track_title">لا توجد أغنية قيد التشغيل</string>
+    <string name="no_track_subtitle">اختر فولدر أو ملفات صوتية من المكتبة</string>
+    <string name="delete_from_library_title">حذف من المكتبة</string>
+    <string name="delete_from_library_msg">سيتم إزالة الأغنية من مكتبة البرنامج فقط ولن تُحذف من جهازك.</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="cd_album_art">غلاف الألبوم</string>
+    <string name="cd_play">تشغيل</string>
+    <string name="cd_pause">إيقاف مؤقت</string>
+    <string name="cd_next">التالي</string>
+    <string name="cd_previous">السابق</string>
+    <string name="cd_shuffle">تشغيل عشوائي</string>
+    <string name="cd_repeat">تكرار</string>
+    <string name="cd_volume">مستوى الصوت</string>
+    <string name="cd_delete_track">حذف من المكتبة</string>
+    <string name="cd_clear_search">مسح البحث</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_cycle_eq">تبديل وضع المعادل</string>
+</resources>

@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">MSA PLAYER</string>
+    <string name="tab_player">Player</string>
+    <string name="tab_library">Library</string>
+    <string name="tab_equalizer">Equalizer</string>
+    <string name="unknown_label">Unknown</string>
+    <string name="pick_folder">Pick Folder</string>
+    <string name="pick_files">Pick Files</string>
+    <string name="search_hint">Search song, artist, or album…</string>
+    <string name="filter_all_songs">All Songs</string>
+    <string name="filter_folders">Folders</string>
+    <string name="filter_artists">Artists</string>
+    <string name="filter_albums">Albums</string>
+    <string name="eq_title">Equalizer</string>
+    <string name="surround_title">Surround Sound</string>
+    <string name="loudness_label">LOUDNESS</string>
+    <string name="no_track_title">No song playing</string>
+    <string name="no_track_subtitle">Choose a folder or audio files from Library</string>
+    <string name="delete_from_library_title">Remove from library</string>
+    <string name="delete_from_library_msg">The song will be removed from the app library only and kept on your device.</string>
+    <string name="action_delete">Remove</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="cd_album_art">Album art</string>
+    <string name="cd_play">Play</string>
+    <string name="cd_pause">Pause</string>
+    <string name="cd_next">Next</string>
+    <string name="cd_previous">Previous</string>
+    <string name="cd_shuffle">Shuffle</string>
+    <string name="cd_repeat">Repeat</string>
+    <string name="cd_volume">Volume</string>
+    <string name="cd_delete_track">Remove from library</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_cycle_eq">Cycle EQ preset</string>
+</resources>
